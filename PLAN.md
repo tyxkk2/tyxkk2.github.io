@@ -2,10 +2,10 @@
 
 | Field | Value |
 | --- | --- |
-| Status | `active` |
-| Current phase | `F3 — Set-wise Retention and Pipeline v2` |
-| Next action | Draft the source-backed SAVEMem/CoRDS/NovaCov comparison matrix in `content/posts/SetWise-Streaming-Memory/index.md`, covering query visibility, memory unit, set objective, budget boundary, and guarantee assumptions, before updating Pipeline v2. |
-| Last updated | 2026-10-20 |
+| Status | `deferred` |
+| Current phase | `F3 — Set-wise Retention and Pipeline v2` (deferred) |
+| Next action | Keep the blog unpublished until the user asks to restore it; then resume the SAVEMem/CoRDS/NovaCov F3 comparison matrix. |
+| Last updated | 2027-01-02 |
 | Baseline observed before plan creation | `e38b12b` on `main` |
 | Research-context cutoff | 2026-09-02 |
 
@@ -98,7 +98,7 @@ or project sources even when the research-context report already contains them.
 | F0 | P0 | `done` | — | Canonical source ledger and naming/version ground truth |
 | F1 | P0 | `done` | F0 | Development overview and discoverable series hub |
 | F2 | P0 | `done` | F0, F1 | Bounded-memory evolution and expanded ReKV note |
-| F3 | P0 | `in_progress` | F0, F1 | Set-wise retention article and Pipeline v2 |
+| F3 | P0 | `deferred` | F0, F1 | Set-wise retention article and Pipeline v2 |
 | F4 | P1 | `not_started` | F0, F1 | Structured long-term state comparison |
 | F5 | P1 | `not_started` | F0, F1 | Verifiable multi-key Video RAG comparison |
 | F6 | P0 | `not_started` | F0, F1 | Real streaming evaluation and benchmark refresh |
@@ -467,7 +467,7 @@ using the same resource-accounting and evidence-recoverability vocabulary.
 
 ## F3 — Set-wise Retention and Pipeline v2
 
-**Status:** `in_progress`
+**Status:** `deferred`
 
 **Priority:** P0  
 **Depends on:** F0, F1
@@ -859,6 +859,7 @@ Initial watchlist:
 
 | Date | Decision | Reason | Downstream effect |
 | --- | --- | --- | --- |
+| 2027-01-02 | Hide the entire blog from the public website and update the completed UIUC internship to past tense. | Explicit user request. | Preserve all blog source files; Hugo excludes posts and their taxonomies, and the homepage and menus no longer link to them. Blog work is deferred until the user chooses to restore it. |
 | 2026-10-19 | Add a standalone Friends page with NAGISA's Blog, an English navigation label, and reusable site details. | The user requested a friend-link page based on NAGISA's page and supplied a four-field Chinese JSON format for sharing their own site. | S2 is a scoped layout exception; use the existing avatar resource at a stable URL and return to F3 after validation. |
 | 2026-10-06 | Merge Home and About into a responsive profile-and-biography homepage, retaining the old About URL as an alias. | The user explicitly requested personal information in the left sidebar and About in the main column. | S1 is a scoped exception to the layout non-goal; research phases and existing About prose keep their scope. |
 | 2026-09-02 | Use one root `PLAN.md` as the only active plan and keep stable rules in `AGENTS.md`. | Prevent multiple current plans from drifting while ensuring future agents discover the workflow. | All phases and work logs are maintained here. |
@@ -907,3 +908,4 @@ lands.
 | 2026-10-19 | S2 wording | this commit | `git diff --check`; Hugo Extended 0.160.1 `make build`; existing `make dev` preview at 1440px/390px; rendered field labels and values checked | Changed the invitation to "send me a message" and set the example to the user's chosen name, Japanese description, and canonical URLs. Field labels and global site identity remain unchanged. |
 | 2026-10-20 | S2 friend link | this commit | First-party link-exchange details checked; TOML front matter and `git diff --check` validated; local Hugo unavailable, so the exact-version build is delegated to the existing push-triggered CI | Added Yukari using the name, homepage URL, avatar, and description published on its Friends page. Existing cards, layout, and the F3 next action are unchanged. |
 | 2026-10-20 | S2 reciprocal friend link | this commit | First-party exchange requirements checked; `git diff --check`; Hugo Extended 0.160.1 `make build`; `make dev` at 1440px/390px with all avatars loaded and no overflow or browser warnings/errors; Biome 2.5.15 check of upstream `friends.ts` | Synchronized to `1c8ddc5` and preserved Yukari before adding Young's Toy Box. Submitted [upstream PR #4](https://github.com/Wesley-Young/wesley-young.github.io/pull/4) with the user's confirmed site details and trailing commas. Unrelated edits are preserved; F3 remains the next research action. |
+| 2027-01-02 | Homepage / blog visibility | this commit | Source and configuration review; exact-version build and deployment delegated to existing GitHub Pages CI; local visual checks pending | Updated the biography and retained research interests, excluded the blog from publication without deleting sources, and removed its homepage and navigation entries. |

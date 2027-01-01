@@ -4,6 +4,10 @@ locale = 'en-US'
 title = 'Yuxuan Tang'
 theme = 'PaperMod'
 
+# Keep blog sources in Git, but exclude the entire blog from the public build.
+ignoreFiles = ['/content/(posts|tags|categories)(/|$)']
+disableKinds = ['taxonomy', 'term']
+
 [taxonomies]
   tag = 'tags'
   category = 'categories'
@@ -26,7 +30,7 @@ theme = 'PaperMod'
           inline = [['$', '$'], ['\\(', '\\)']]
 
 [params]
-  description = "Notes on LLM systems, efficient inference, and long-video understanding by Yuxuan Tang."
+  description = "Personal homepage of Yuxuan Tang, with interests in LLM systems, efficient inference, and long-video understanding."
   images = ["images/bg.jpg"]
   defaultTheme = "auto"
   defaultPostDecorImage = "images/bg.jpg"
@@ -74,19 +78,10 @@ theme = 'PaperMod'
   name = "bilibili"
   url = "https://space.bilibili.com/163827523"
 
-[[params.profileMode.buttons]]
-  name = "Blog"
-  url = "/posts/"
-
 [[menus.main]]
   name = "Home"
   url = "/"
   weight = 10
-
-[[menus.main]]
-  name = "Blog"
-  url = "/posts/"
-  weight = 30
 
 [[menus.main]]
   name = "Friends"
